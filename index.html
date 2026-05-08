@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tiesuGo · Personal Site</title>
+  <meta name="description" content="tiesuGo 的个人主页 —— 开发者、极客、终身学习者。" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--1" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand">
+        <span class="nav__logo">&lt;/&gt;</span>
+        <span class="nav__name">tiesuGo</span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <div class="nav__actions">
+        <button id="themeToggle" class="icon-btn" aria-label="切换主题" title="切换主题">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggle" class="icon-btn icon-btn--menu" aria-label="菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">
+            <span class="dot"></span> 可远程协作 · 接受新项目
+          </p>
+          <h1 class="hero__title">
+            你好，我是 <span class="grad">tiesuGo</span><br/>
+            一个热爱构建的 <span class="typed" id="typed">开发者</span><span class="caret">|</span>
+          </h1>
+          <p class="hero__desc">
+            专注于 Web 全栈、开发者工具与云原生。<br/>
+            相信优雅的代码能让复杂的事情变得简单。
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">查看作品</a>
+            <a href="#contact" class="btn btn--ghost">联系我 &rarr;</a>
+          </div>
+          <div class="hero__stats">
+            <div><strong>5+</strong><span>年开发经验</span></div>
+            <div><strong>30+</strong><span>开源提交</span></div>
+            <div><strong>∞</strong><span>学习热情</span></div>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card__bar">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="code-card__file">about.ts</span>
+            </div>
+<pre class="code-card__body"><code><span class="tk-k">const</span> <span class="tk-v">me</span> = {
+  <span class="tk-p">name</span>: <span class="tk-s">'tiesuGo'</span>,
+  <span class="tk-p">role</span>: <span class="tk-s">'Full-Stack Developer'</span>,
+  <span class="tk-p">stack</span>: [<span class="tk-s">'TS'</span>, <span class="tk-s">'React'</span>, <span class="tk-s">'Node'</span>, <span class="tk-s">'Go'</span>],
+  <span class="tk-p">hobbies</span>: [<span class="tk-s">'开源'</span>, <span class="tk-s">'阅读'</span>, <span class="tk-s">'骑行'</span>],
+  <span class="tk-p">motto</span>: <span class="tk-s">'Build. Learn. Repeat.'</span>,
+};
+
+<span class="tk-k">export default</span> me;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__tag">About</span>
+          <h2 class="section__title">关于我</h2>
+          <p class="section__sub">从代码里找到乐趣，从问题里找到成长。</p>
+        </header>
+        <div class="about reveal">
+          <p>
+            我是一名全栈开发者，平时喜欢折腾一切能提升效率的工具。
+            工作中，我既写前端界面，也做后端服务，偶尔也会写一些运维脚本。
+          </p>
+          <p>
+            我相信 <em>简洁优于复杂，清晰优于巧妙</em>。
+            在业余时间，我会把有趣的想法做成小工具开源出来，希望能帮到更多人。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__tag">Skills</span>
+          <h2 class="section__title">技能栈</h2>
+          <p class="section__sub">以下是我日常使用与熟悉的技术。</p>
+        </header>
+        <div class="skills">
+          <article class="skill-card reveal">
+            <div class="skill-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <h3>前端</h3>
+            <p>HTML · CSS · TypeScript · React · Vue · Vite</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            </div>
+            <h3>后端</h3>
+            <p>Node.js · Go · Python · PostgreSQL · Redis</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </div>
+            <h3>云 / DevOps</h3>
+            <p>Docker · Kubernetes · GitHub Actions · AWS</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 22l-6-4-6 4 1.5-8.5L2 9h7z"/></svg>
+            </div>
+            <h3>工程素养</h3>
+            <p>TDD · CI/CD · 代码审查 · 系统设计</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__tag">Projects</span>
+          <h2 class="section__title">精选项目</h2>
+          <p class="section__sub">一些让我觉得有趣或自豪的作品。</p>
+        </header>
+        <div class="projects">
+          <a class="project-card reveal" href="https://github.com/tiesuGo" target="_blank" rel="noopener">
+            <div class="project-card__cover project-card__cover--1">
+              <span>01</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Personal Site</h3>
+              <p>你正在看的这个站点，纯静态，托管在 GitHub Pages。</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+            </div>
+          </a>
+          <a class="project-card reveal" href="https://github.com/tiesuGo" target="_blank" rel="noopener">
+            <div class="project-card__cover project-card__cover--2">
+              <span>02</span>
+            </div>
+            <div class="project-card__body">
+              <h3>CLI 工具集</h3>
+              <p>一组提升日常开发效率的小工具，持续更新中。</p>
+              <div class="tags">
+                <span>Go</span><span>CLI</span>
+              </div>
+            </div>
+          </a>
+          <a class="project-card reveal" href="https://github.com/tiesuGo" target="_blank" rel="noopener">
+            <div class="project-card__cover project-card__cover--3">
+              <span>03</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Web 组件库</h3>
+              <p>基于 React 的轻量组件库，注重可访问性与主题化。</p>
+              <div class="tags">
+                <span>React</span><span>TypeScript</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">保持联系</h2>
+          <p class="section__sub">有合作或想法？欢迎随时来聊。</p>
+        </header>
+        <div class="contact reveal">
+          <a class="contact__item" href="mailto:hello@example.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <strong>Email</strong>
+              <span>hello@example.com</span>
+            </div>
+          </a>
+          <a class="contact__item" href="https://github.com/tiesuGo" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.67 5.57.67 11.83c0 5 3.24 9.24 7.74 10.74.56.1.77-.25.77-.55 0-.27-.01-.99-.02-1.94-3.15.69-3.81-1.52-3.81-1.52-.52-1.31-1.27-1.66-1.27-1.66-1.03-.71.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.02 1.74 2.67 1.24 3.32.95.1-.74.4-1.24.72-1.52-2.51-.29-5.15-1.26-5.15-5.59 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-3 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.61 1.56.23 2.71.11 3 .72.79 1.16 1.8 1.16 3.03 0 4.34-2.64 5.3-5.16 5.58.41.35.77 1.04.77 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.21.66.78.55 4.49-1.5 7.73-5.74 7.73-10.74C23.33 5.57 18.27.5 12 .5z"/></svg>
+            <div>
+              <strong>GitHub</strong>
+              <span>@tiesuGo</span>
+            </div>
+          </a>
+          <a class="contact__item" href="#" onclick="return false;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg>
+            <div>
+              <strong>即时消息</strong>
+              <span>可留言，看到就会回复</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> tiesuGo · Built with <span class="heart">♥</span> and hosted on GitHub Pages</p>
+      <a href="#top" class="footer__top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

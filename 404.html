@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 · 页面走丢了</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .notfound {
+      min-height: 80vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 4rem 1rem; text-align: center;
+    }
+    .notfound__code {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: clamp(5rem, 18vw, 10rem); font-weight: 800; line-height: 1;
+      background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+      margin: 0 0 1rem;
+    }
+    .notfound h1 { margin: 0 0 .5rem; font-size: clamp(1.4rem, 3vw, 2rem); }
+    .notfound p { color: var(--text-muted); margin: 0 0 2rem; max-width: 520px; }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--1" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--2" aria-hidden="true"></div>
+
+  <main class="notfound">
+    <div>
+      <p class="notfound__code">404</p>
+      <h1>这个页面不见了</h1>
+      <p>也许你输错了地址，也许它已经搬家了。回首页看看吧。</p>
+      <a href="./" class="btn btn--primary">返回首页</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var k = 'tiesugo-theme';
+      var t;
+      try { t = localStorage.getItem(k); } catch (_) {}
+      if (!t) {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</body>
+</html>
